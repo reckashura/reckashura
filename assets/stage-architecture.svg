@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#5c677d"/>
+    </marker>
+  </defs>
+  <rect width="900" height="380" rx="14" fill="#f8f9fa"/>
+  <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#1b263b">Surveillance temps réel d'un moteur CC : architecture</text>
+
+  <!-- Motor -->
+  <g>
+    <rect x="30" y="140" width="140" height="80" rx="10" fill="#ffffff" stroke="#5c677d" stroke-width="2"/>
+    <text x="100" y="175" text-anchor="middle" font-size="15" font-weight="700" fill="#1b263b">Moteur CC</text>
+    <text x="100" y="197" text-anchor="middle" font-size="12" fill="#5c677d">réducteur 43,8:1</text>
+  </g>
+  <!-- Sensors -->
+  <g>
+    <rect x="220" y="80" width="170" height="64" rx="10" fill="#e0f7fa" stroke="#0096c7" stroke-width="2"/>
+    <text x="305" y="107" text-anchor="middle" font-size="14" font-weight="700" fill="#1b263b">Encodeur quadrature</text>
+    <text x="305" y="127" text-anchor="middle" font-size="12" fill="#5c677d">vitesse (tr/min)</text>
+    <rect x="220" y="216" width="170" height="64" rx="10" fill="#e0f7fa" stroke="#0096c7" stroke-width="2"/>
+    <text x="305" y="243" text-anchor="middle" font-size="14" font-weight="700" fill="#1b263b">Capteur Hall ACS712</text>
+    <text x="305" y="263" text-anchor="middle" font-size="12" fill="#5c677d">courant (mA)</text>
+  </g>
+  <!-- Arduino -->
+  <g>
+    <rect x="440" y="120" width="170" height="120" rx="10" fill="#ffffff" stroke="#0096c7" stroke-width="2.5"/>
+    <text x="525" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#1b263b">Arduino Mega 2560</text>
+    <text x="525" y="174" text-anchor="middle" font-size="12" fill="#5c677d">acquisition · régulation P</text>
+    <text x="525" y="193" text-anchor="middle" font-size="12" fill="#5c677d">commande PWM (pont H)</text>
+    <text x="525" y="212" text-anchor="middle" font-size="12" fill="#5c677d">LED d'état</text>
+  </g>
+  <!-- FPGA -->
+  <g>
+    <rect x="690" y="120" width="180" height="120" rx="10" fill="#1b263b"/>
+    <text x="780" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">FPGA DE1-SoC</text>
+    <text x="780" y="174" text-anchor="middle" font-size="12" fill="#90e0ef">classification en VHDL</text>
+    <text x="780" y="193" text-anchor="middle" font-size="12" fill="#90e0ef">trame UART</text>
+    <text x="780" y="212" text-anchor="middle" font-size="12" fill="#90e0ef">0xAA · état · 0x55</text>
+  </g>
+
+  <g stroke="#5c677d" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <path d="M170 165 Q195 112 218 112"/>
+    <path d="M170 195 Q195 248 218 248"/>
+    <path d="M390 112 Q420 112 438 150"/>
+    <path d="M390 248 Q420 248 438 210"/>
+    <path d="M612 160 H688"/>
+    <path d="M688 200 H612"/>
+    <path d="M500 240 C500 360 100 360 100 224" stroke-dasharray="6 5"/>
+  </g>
+  <text x="650" y="152" text-anchor="middle" font-size="11" fill="#5c677d">mesures</text>
+  <text x="650" y="216" text-anchor="middle" font-size="11" fill="#5c677d">verdict</text>
+  <text x="300" y="350" text-anchor="middle" font-size="11" fill="#5c677d">PWM selon l'état</text>
+
+  <!-- States -->
+  <g font-size="12" font-weight="700">
+    <rect x="650" y="268" width="66" height="26" rx="13" fill="#2a9d8f"/><text x="683" y="285" text-anchor="middle" fill="#fff">NORMAL</text>
+    <rect x="724" y="268" width="74" height="26" rx="13" fill="#e9a23b"/><text x="761" y="285" text-anchor="middle" fill="#fff">DÉGRADÉ</text>
+    <rect x="806" y="268" width="64" height="26" rx="13" fill="#d62828"/><text x="838" y="285" text-anchor="middle" fill="#fff">DÉFAUT</text>
+  </g>
+  <text x="760" y="318" text-anchor="middle" font-size="11" fill="#5c677d">PWM 100 % · PWM 50 % · arrêt moteur</text>
+</svg>

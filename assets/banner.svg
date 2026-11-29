@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="1" stop-color="#1b263b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00b4d8"/>
+      <stop offset="1" stop-color="#90e0ef"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- Circuit traces -->
+  <g fill="none" stroke="#00b4d8" stroke-opacity="0.35" stroke-width="2">
+    <path d="M820 40 H930 V110 H1040 V60 H1160"/>
+    <path d="M820 260 H900 V190 H1010 V240 H1160"/>
+    <path d="M940 150 H1160"/>
+    <path d="M760 150 H850"/>
+  </g>
+  <g fill="#00b4d8">
+    <circle cx="820" cy="40" r="5"/><circle cx="1160" cy="60" r="5"/>
+    <circle cx="820" cy="260" r="5"/><circle cx="1160" cy="240" r="5"/>
+    <circle cx="1160" cy="150" r="5"/><circle cx="760" cy="150" r="5"/>
+  </g>
+  <!-- Chip -->
+  <g transform="translate(850 105)">
+    <rect width="90" height="90" rx="8" fill="#0d1b2a" stroke="url(#accent)" stroke-width="3"/>
+    <g stroke="#90e0ef" stroke-width="3">
+      <path d="M20 -12V0M45 -12V0M70 -12V0M20 90V102M45 90V102M70 90V102"/>
+      <path d="M-12 20H0M-12 45H0M-12 70H0M90 20H102M90 45H102M90 70H102"/>
+    </g>
+    <text x="45" y="53" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#90e0ef">FPGA</text>
+  </g>
+
+  <text x="60" y="105" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#90e0ef">Bonjour, je suis</text>
+  <text x="60" y="155" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Ariel Toussaint Bekobo Nguedi</text>
+  <rect x="60" y="175" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="60" y="215" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#e0e1dd">Étudiant finissant en génie informatique</text>
+  <text x="60" y="250" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#00b4d8">Systèmes embarqués · FPGA / VHDL · Conception ASIC · Commande</text>
+</svg>
