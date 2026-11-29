@@ -12,67 +12,100 @@
 
 ## 👋 À propos de moi
 
-Je suis **étudiant finissant en génie informatique**, passionné par la frontière entre le logiciel et le matériel : là où le code prend le contrôle de moteurs, de capteurs et de circuits.
+**CPI, étudiant finissant au baccalauréat en génie informatique** (concentration systèmes informatiques) à l'Université du Québec en Outaouais, diplomation prévue en avril 2027. Je conçois des solutions où le logiciel et le matériel interagissent de façon **fiable et déterministe**, de l'instrumentation jusqu'à la validation.
 
-- 🔌 **Systèmes embarqués** : Arduino, acquisition de capteurs, commande de moteurs, communication UART, SPI et I²C
-- 🧠 **Conception numérique** : VHDL, FPGA (DE1-SoC), simulation ModelSim, synthèse Quartus
-- 🏭 **Microélectronique** : flot ASIC complet RTL-to-GDS en CMOS 65 nm (Cadence Genus et Innovus)
-- 📈 **Automatique** : modélisation, représentation d'état, retour d'état et swing-up avec MATLAB/Simulink
-- 🎯 **Je recherche** un stage ou un premier emploi en systèmes embarqués, FPGA ou conception matérielle. N'hésite pas à me contacter !
+- 🔌 **Systèmes embarqués et temps réel** : micrologiciels en C/C++, interruptions, boucles non bloquantes, régulation en boucle fermée
+- 🧠 **Conception numérique** : VHDL sur FPGA et CPLD, simulation ModelSim, synthèse Quartus Prime
+- 🏭 **Microélectronique** : flot ASIC complet RTL-to-GDS en CMOS 65 nm (Cadence Genus et Innovus), analyse de timing statique
+- 👨‍🏫 **Assistant d'enseignement** en programmation des systèmes embarqués (C/C++) à l'UQO depuis septembre 2026
+- 🏅 Membre **IEEE** et **OIQ** · Président du Conseil des étudiants en génie (CEG-UQO) · Bilingue français / anglais
+- 🎯 **Je recherche** des opportunités en systèmes embarqués, FPGA ou conception matérielle, en particulier dans les systèmes critiques. N'hésite pas à me contacter !
 
 ---
 
-## 🛠️ Technologies et outils
+## 🛠️ Compétences techniques
 
 **Langages**
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![VHDL](https://img.shields.io/badge/VHDL-1b263b?style=flat-square&logo=v&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square&logo=mathworks&logoColor=white)
-![Tcl](https://img.shields.io/badge/Tcl-555555?style=flat-square&logo=tcl&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-1b263b?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![UML](https://img.shields.io/badge/UML-5c677d?style=flat-square)
 
-**Matériel**
+**Matériel et conception numérique**
 
-![Arduino](https://img.shields.io/badge/Arduino%20Mega-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![FPGA](https://img.shields.io/badge/FPGA%20DE1--SoC-0071C5?style=flat-square&logo=intel&logoColor=white)
-![Quanser](https://img.shields.io/badge/Quanser%20SRV02-333333?style=flat-square)
+![CPLD](https://img.shields.io/badge/CPLD-0071C5?style=flat-square)
+![ASIC](https://img.shields.io/badge/ASIC%20RTL--to--GDS-1b263b?style=flat-square)
+![CMOS](https://img.shields.io/badge/CMOS-65%20nm-5c677d?style=flat-square)
+![STA](https://img.shields.io/badge/Analyse%20de%20timing-STA-5c677d?style=flat-square)
+![Arduino](https://img.shields.io/badge/Arduino%20Mega%202560-00878F?style=flat-square&logo=arduino&logoColor=white)
 
-**Outils**
+**Outils de développement**
 
-![Quartus](https://img.shields.io/badge/Intel%20Quartus-0071C5?style=flat-square&logo=intel&logoColor=white)
-![ModelSim](https://img.shields.io/badge/ModelSim-1b263b?style=flat-square)
 ![Cadence](https://img.shields.io/badge/Cadence%20Genus%20%2F%20Innovus-D71920?style=flat-square)
-![Simulink](https://img.shields.io/badge/Simulink-E16737?style=flat-square&logo=mathworks&logoColor=white)
-![Fritzing](https://img.shields.io/badge/Fritzing-8A0000?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Quartus](https://img.shields.io/badge/Quartus%20Prime-0071C5?style=flat-square&logo=intel&logoColor=white)
+![ModelSim](https://img.shields.io/badge/ModelSim-1b263b?style=flat-square)
+![Keil](https://img.shields.io/badge/Keil%20%C2%B5Vision-394EFF?style=flat-square&logo=arm&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00878F?style=flat-square&logo=arduino&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Modélisation, analyse et instrumentation**
+
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square&logo=mathworks&logoColor=white)
+![Simulink](https://img.shields.io/badge/Simulink-E16737?style=flat-square&logo=mathworks&logoColor=white)
+![Multisim](https://img.shields.io/badge/Multisim-0D6EFD?style=flat-square)
+![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white)
+![Oscilloscope](https://img.shields.io/badge/Oscilloscope%20%26%20multim%C3%A8tre-2a9d8f?style=flat-square)
+![WaveForms](https://img.shields.io/badge/WaveForms-2a9d8f?style=flat-square)
+![Lab-Volt](https://img.shields.io/badge/Lab--Volt-2a9d8f?style=flat-square)
+
+**Systèmes d'exploitation**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
 ### 🗺️ Mes domaines de compétence
 
 ```mermaid
 mindmap
   root((Génie<br/>informatique))
-    Systèmes embarqués
-      Arduino Mega 2560
-      Capteurs : RFID, ultrason, Hall, encodeur
-      UART, SPI, I²C
-      Commande PWM
+    Systèmes embarqués et temps réel
+      Micrologiciel C et C++
+      Interruptions et sections critiques
+      Boucles non bloquantes
+      Régulation PID et PI
+      UART, PWM, encodeurs en quadrature
+      Watchdog logiciel
     Conception numérique
       VHDL
-      FPGA DE1-SoC
+      FPGA et CPLD
       Machines à états
-      Bancs de test ModelSim
-    Microélectronique
+      Simulation ModelSim
+    Microélectronique ASIC
       Flot RTL-to-GDS
-      CMOS 65 nm
-      Synthèse Genus
-      Placement-routage Innovus
-    Automatique
+      Cellules standards CMOS 65 nm
+      Synthèse et placement-routage
+      Analyse de timing statique
+    Intégration matériel-logiciel
+      Microcontrôleurs et microprocesseurs
+      Adaptation de niveaux logiques
+      Dimensionnement de composants
+      Lecture de fiches techniques
+    Instrumentation et mesure
+      Conditionnement de signaux
+      Étalonnage de capteurs
+      Oscilloscope et multimètre
+      Analyse statistique des mesures
+    Modélisation et logiciel
+      MATLAB et Simulink
       Représentation d'état
-      Placement de pôles
-      Swing-up énergétique
-      MATLAB / Simulink
+      Java et modélisation UML
+      Cahier des charges IEEE
 ```
 
 ---
